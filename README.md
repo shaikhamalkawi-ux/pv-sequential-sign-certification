@@ -1,6 +1,6 @@
 # PV sequential sign certification
 
-Research companion to **Exact robustness and finite adaptability of sequential sign decisions under coupled calibration gains** (EC10-RC3; RV1/RV2 verification). Journal of Global Optimization is the intended journal; this is an author-review research release, not a published article or a claim of journal acceptance.
+Research companion to **Exact robustness and finite adaptability of sequential sign decisions under coupled calibration gains** (EC10-RC5 author-review candidate; original ESTI14 planner from EC10-RC3). Journal of Global Optimization is the intended journal; this is an author-review research release, not a published article or a claim of journal acceptance.
 
 ## Try the interactive companion
 
@@ -11,6 +11,10 @@ Research companion to **Exact robustness and finite adaptability of sequential s
 - Use **Load recorded example**, then compare the reference-bank choices for four distinct objectives. Try the five-reference G(1) shared-vector mean to see a bounded recommendation rather than an exact optimum. Lower the inventory to four to see infeasibility.
 - Use **Load 8-condition example** to explore the 252 deadline/mean choices with independently adverse pair-conditioned gains. For G(1), inventory five and deadline eight, the archived optimal completion coordinate measure is 67.435320%; not an every-pair guarantee.
 - The separate editable teaching example illustrates why a strict first crossing need not give the correct full-response sign. It uses synthetic numbers, not measurements.
+
+### V4 — separate engineering simulation evidence
+
+Open **Simulation**, then select a scenario and response contract, or load the nominal missed-failure example. The panel displays 39 rounded group summaries from the exact 5,148-path post-run continuous-weight audit (41 wrong-first paths for the prespecified four-reference bank, 11 detected by the five-anchor grid; 30 missed). The two larger prespecified banks had no wrong-first or tie-invalid path in the frozen scenarios. These are not independent specimens, probabilities, general bank guarantees, or measured savings. The electrical model is CEC using pvlib 0.13.1 ([Anderson et al. 2023](https://doi.org/10.21105/joss.05994), [Dobos 2012](https://doi.org/10.1115/1.4005759)). The original Colab solver comparison and a separate diode-voltage numerical cross-check solve the same physical equation. `code/verify_electrical.py` checks the exact controlled P1 archive if lawfully supplied; that archive, selected CEC parameter table, original weight vector and exact private ledgers are not redistributed here. Only rounded summaries and a rounded illustration are added. The original planner still operates on its original contract, not the RC4 additional-margin contract or the simulated cohort. Physical STOP remains HOLD.
 
 ### V3 — measurement decision studio
 

@@ -36,3 +36,18 @@ for key,filename in [('s22','s22_record_compatibility_summary.csv'),('s23','s23_
 assert [(int(r['eligible']),int(r['affected'])) for r in evidence['s22']]==[(90,6),(64,6),(45,2),(28,2)]
 assert [(int(r['correct']),int(r['residual_premise'])) for r in evidence['s23']]==[(120,80),(120,120),(120,120),(120,120)]
 print('PASS: eight archived diagnostic summary records embedded unchanged.')
+
+# Simulation evidence is a separate display ledger, not a new planner.
+sim=json.loads((R/'data/simulation_summary.json').read_text())
+assert json.loads(re.search(r'<script id="simulationLedger" type="application/json">(.*?)</script>',html,re.S)[1])==sim
+assert sim['physical_stop']=='HOLD' and sim['provenance']=='SIMULATED_CEC_FROZEN_DECIMALS'
+assert len(sim['groups'])==39 and len(sim['fit_free'])==14 and len(sim['aggregate'])==3
+assert all(r['paths']==132 and r['wrong_paths']>=r['anchor_wrong_paths'] and r['hidden_wrong_paths']==r['wrong_paths']-r['anchor_wrong_paths'] for r in sim['groups'])
+for row in sim['aggregate']:
+ q=[r for r in sim['groups'] if r['inventory']==row['inventory']]
+ assert len(q)==13
+ for k in ('paths','wrong_paths','tie_invalid_paths','anchor_wrong_paths','hidden_wrong_paths'):assert sum(r[k] for r in q)==row[k]
+ assert abs(sum(r['mean_conditions'] for r in q)/13-row['mean_conditions'])<2e-6
+assert [(r['inventory'],r['wrong_paths'],r['anchor_wrong_paths'],r['hidden_wrong_paths']) for r in sim['aggregate']]==[(4,41,11,30),(6,0,0,0),(12,0,0,0)]
+assert all(not sim['example']['left_approx']<t<sim['example']['right_approx'] for t in sim['example']['anchors'])
+print('PASS: separate 39 simulation-group summaries, 14 fit summaries and aggregate identities.')
