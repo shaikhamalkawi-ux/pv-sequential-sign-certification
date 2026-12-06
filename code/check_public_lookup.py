@@ -28,3 +28,11 @@ assert len(deadline_rows)==252 and {(r['cap'],r['inventory_cap'],r['objective'])
 assert collections.Counter(r['status'] for r in deadline_rows)=={'EXACT_LEXICOGRAPHIC_OPTIMUM':238,'NO_CERTIFICATE':14}
 assert all(r['physical_stop']=='HOLD' for r in deadline_rows)
 print('PASS: 252 deadline rows, exact embedded CSV parity, status and coverage checks.')
+
+# Validate the evidence panel against the retained compact summaries.
+evidence=json.loads(re.search(r'<script id="evidenceLedger" type="application/json">(.*?)</script>',html,re.S)[1])
+for key,filename in [('s22','s22_record_compatibility_summary.csv'),('s23','s23_measured_curve_summary.csv')]:
+ with (R/'data'/filename).open(newline='') as f:assert evidence[key]==list(csv.DictReader(f))
+assert [(int(r['eligible']),int(r['affected'])) for r in evidence['s22']]==[(90,6),(64,6),(45,2),(28,2)]
+assert [(int(r['correct']),int(r['residual_premise'])) for r in evidence['s23']]==[(120,80),(120,120),(120,120),(120,120)]
+print('PASS: eight archived diagnostic summary records embedded unchanged.')

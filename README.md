@@ -12,6 +12,12 @@ Research companion to **Exact robustness and finite adaptability of sequential s
 - Use **Load 8-condition example** to explore the 252 deadline/mean choices with independently adverse pair-conditioned gains. For G(1), inventory five and deadline eight, the archived optimal completion coordinate measure is 67.435320%; not an every-pair guarantee.
 - The separate editable teaching example illustrates why a strict first crossing need not give the correct full-response sign. It uses synthetic numbers, not measurements.
 
+### V3 — measurement decision studio
+
+The standalone HTML interface now provides a clearer three-step workflow, three one-click worked configurations (bounded, exact, infeasible), a scope-confirmation progress indicator, a deadline envelope chart with all thirteen separate optimal choices, an inventory sensitivity table, a combined JSON decision report, CSV comparison export, and browser print/save-PDF. The S22/S23 evidence panel reads the existing rounded summary files directly at build time. The 168-cell comparison uses the distinct campaign-cell optimum, includes reference cells, and excludes offline certificate construction; it is not measured cost or time. The deadline curve is an envelope of independently selected banks, not a fixed-bank curve or a probability. No Python is required at runtime; retain Python for scientific verification, reproducibility and building the static HTML. The scientific inputs, lookup ledgers and original verifiers remain byte-identical to V2.
+
+Use **Start with a worked example**, then inspect **Decision report** and **Deadline**. The bounded case deliberately demonstrates unresolved optimality. The exact and infeasible examples explain how the original safe-bank family responds to a four-reference inventory limit. All four scope declarations remain required; invalid scope or an infeasible case suppresses decision reports and exports. The editable teaching lab still uses exact integer arithmetic on synthetic numbers only. Physical STOP remains HOLD.
+
 ## What this public release contains
 
 - `data/decision_lookup.csv`: all 72 requests from the archived four-objective EC10 planner, with selected reference IDs, proof status and rounded objective values (outward-rounded interval/regret bounds). These are derived decision records, not producer measurements. 51 exact-objective selections, 16 proved selections with bounded objective values, one unresolved optimum with bounded regret, four infeasible requests.

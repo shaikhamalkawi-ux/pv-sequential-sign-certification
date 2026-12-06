@@ -8,4 +8,8 @@ with (ROOT/'data/deadline_lookup_rounded.csv').open(newline='') as f:
 template=(ROOT/'code/app_template.html').read_text()
 assert template.count('__LEDGER__')==template.count('__DEADLINES__')==1
 compact=lambda x:json.dumps(x,separators=(',',':'))
-(ROOT/'docs/index.html').write_text(template.replace('__LEDGER__',compact(rows)).replace('__DEADLINES__',compact({'fields':fields,'rows':deadlines})),encoding='utf-8')
+evidence={}
+for key,name in [('s22','s22_record_compatibility_summary.csv'),('s23','s23_measured_curve_summary.csv')]:
+    with (ROOT/'data'/name).open(newline='') as f:evidence[key]=list(csv.DictReader(f))
+assert template.count('__EVIDENCE__')==1
+(ROOT/'docs/index.html').write_text(template.replace('__LEDGER__',compact(rows)).replace('__DEADLINES__',compact({'fields':fields,'rows':deadlines})).replace('__EVIDENCE__',compact(evidence)),encoding='utf-8')
