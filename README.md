@@ -4,7 +4,9 @@ Research companion to **Exact robustness and finite adaptability of sequential s
 
 ## Try the interactive companion
 
-- Hosted site (once GitHub Pages is enabled): https://shaikhamalkawi-ux.github.io/pv-sequential-sign-certification/
+**Primary interface: standalone HTML/JavaScript (`docs/index.html`).** No Python, Colab, installation, login or server is required to use the downloaded application. Python is retained only for scientific verification, reproducibility and rebuilding the static application.
+
+- Hosted site (GitHub Pages activation required): https://shaikhamalkawi-ux.github.io/pv-sequential-sign-certification/
 - [Browser application source](docs/index.html): download the HTML file and open it locally. It works offline without a server, account, installation or external data transfers.
 - Use **Load recorded example**, then compare the reference-bank choices for four distinct objectives. Try the five-reference G(1) shared-vector mean to see a bounded recommendation rather than an exact optimum. Lower the inventory to four to see infeasibility.
 - The separate editable teaching example illustrates why a strict first crossing need not give the correct full-response sign. It uses synthetic numbers, not measurements.
