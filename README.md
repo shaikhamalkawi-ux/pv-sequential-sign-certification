@@ -1,0 +1,36 @@
+# PV sequential sign certification
+
+Research companion to **Exact robustness and finite adaptability of sequential sign decisions under coupled calibration gains** (EC10-RC3; RV1/RV2 verification). Journal of Global Optimization is the intended journal; this is an author-review research release, not a published article or a claim of journal acceptance.
+
+## Try the interactive companion
+
+- Hosted site (once GitHub Pages is enabled): https://shaikhamalkawi-ux.github.io/pv-sequential-sign-certification/
+- [Browser application source](docs/index.html): download the HTML file and open it locally. It works offline without a server, account, installation or external data transfers.
+- Use **Load recorded example**, then compare the reference-bank choices for four distinct objectives. Try the five-reference G(1) shared-vector mean to see a bounded recommendation rather than an exact optimum. Lower the inventory to four to see infeasibility.
+- The separate editable teaching example illustrates why a strict first crossing need not give the correct full-response sign. It uses synthetic numbers, not measurements.
+
+## What this public release contains
+
+- `data/decision_lookup.csv`: all 72 requests from the archived four-objective EC10 planner, with selected reference IDs, proof status and rounded objective values (outward-rounded interval/regret bounds). These are derived decision records, not producer measurements. 51 exact-objective selections, 16 proved selections with bounded objective values, one unresolved optimum with bounded regret, four infeasible requests.
+- `data/deadline_lookup_rounded.csv`: 252 archived deadline/mean requests, 238 feasible and 14 infeasible. `data/s22_record_compatibility_summary.csv` and `data/s23_measured_curve_summary.csv`: aggregate diagnostic summaries only; S23 counts repeated anchor cases on three modules, not independent specimens.
+- `docs/index.html`: self-contained interactive display of those archived decisions plus an exact-decimal synthetic first-acceptance exercise. No external requests are needed. It does not recompute the complete empirical optimization or authenticate user inputs.
+- `code/certification.py`: small, independently runnable exact-rational implementations of local range compression (Proposition 1) and the prescribed fixed-path strict first-acceptance rule. `tests/test_core.py` tests these on explicitly synthetic examples.
+- `source_snapshot/`: selected original EC10 verification scripts and input-hash register, unchanged from the private companion. These are supplied for inspection; full replay additionally requires the exact lawful source files and archived certificate ledgers described there. They are not a self-contained reproduction of the historical scientific chain.
+
+Run the public exact-arithmetic examples and data checks with Python 3.11 or later (standard library only):
+
+```sh
+python -m unittest discover -s tests -v
+python code/check_public_lookup.py
+python code/build_public_app.py  # deterministic HTML rebuild
+```
+
+## Scientific scope
+
+The recorded lookup is restricted to ESTI14 (12 identities, 14 common conditions), the original full Albuquerque–Swiss weight segment, two frozen orders, two separate partitions, fixed held responses, x=1, and the two stipulated differential caps R(1) and G(1). Inventory is an upper limit on reference identities. Counts include STC; full-charge campaign cells charge each reference's 14 cells. The offline certificate construction cost is excluded. The role-conditioned shared gain vector is not a physically perturbed whole panel. Interval lengths are not climate probabilities. Shared-vector mean bounds do not establish exact objective attainment, and the G(1), five-reference shared-mean optimum remains unresolved. All results are conditional mathematical/retrospective findings. **Physical STOP remains HOLD.**
+
+## Data, access and reuse
+
+Original producer matrices, I–V curves, weather records, historical transcriptions, detailed source-dependent witness ledgers and private working archives are deliberately not redistributed. See [SOURCE_ACCESS.md](SOURCE_ACCESS.md). Public availability of this limited companion was requested by the repository owner; source-owner rights and coauthor approval of the manuscript remain separate. Public visibility is not a grant of a new open-source or data licence. No third-party licence is inferred or changed; repository-wide reuse licence remains an author decision.
+
+To cite this development release, use the research title above, the exact Git commit, and the repository URL. No DOI or publication status is implied. Preserve source citations and the stated limitations.
