@@ -1,0 +1,62 @@
+{
+  "Campaign_Reuse_Audit.zip": {
+    "sha256": "d128c4b5b560037f02828f2db70a5621edd23ace0275e87bc66dd2563ffa71fe",
+    "manifest_rows": 9,
+    "bad": []
+  },
+  "EC5_Committee_Audit_RETAINED.zip": {
+    "sha256": "3bb18eb7c9e369571a4cbb8aa73352567a7df87225aea8e8e265fe64e47dcaaf",
+    "manifest_rows": 23,
+    "bad": []
+  },
+  "FirstStop_Census_Audit.zip": {
+    "sha256": "2c401b92e26198f6e53210c1223ae2d7bb018d8420ca7f6d151175a5e7ad7a09",
+    "manifest_rows": 17,
+    "bad": []
+  },
+  "Generalization_Audit.zip": {
+    "sha256": "2e3acde87df872782fb7936d8a804c6ab7745e371224e6c9ffd10b1c88a1f66c",
+    "manifest_rows": 32,
+    "bad": []
+  },
+  "OperationalDecisionCompanion.zip": {
+    "sha256": "7412db80f33ce7770e4344a6562df4d3d6b544a96ea35f2175517a297d346b91",
+    "manifest_rows": 21,
+    "bad": []
+  },
+  "RC5_Verification_Companion_RETAINED.zip": {
+    "sha256": "48d35c86962841a8593a5642c3c745060e931711b1789ba4ac08c19e8f48c67b",
+    "manifest_rows": 14,
+    "bad": []
+  },
+  "Retrospective_Transfer_Audit.zip": {
+    "sha256": "20f281a866bfd6e6104a75b3b59bab1b6bb6de8216d3a5705c8b512cd0a087da",
+    "manifest_rows": 24,
+    "bad": []
+  },
+  "Robust_Campaign_Audit.zip": {
+    "sha256": "6f530c221595debbf998168b5cc23aff75e36910404df8c2b02192e1139fb085",
+    "manifest_rows": 7,
+    "bad": []
+  },
+  "Scientific_Budget_Audit_RETAINED.zip": {
+    "sha256": "76b1a2b37c60a79eec647c7d69614a5315e4f8619d44879ad24a84f9029aa0cc",
+    "manifest_rows": 84,
+    "bad": []
+  },
+  "Shared_Gain_Campaign_Audit.zip": {
+    "sha256": "bca2bce3cb3e6150fde90c7c96a40f3c4580fecf5f2022f93b08d9628787e757",
+    "manifest_rows": 15,
+    "bad": []
+  },
+  "Shared_Pair_Mean_Audit.zip": {
+    "sha256": "f41e7965c9af7c7807666a4e69657fd3507b1c6a8444818f350df1f5a453ac9a",
+    "manifest_rows": 13,
+    "bad": []
+  },
+  "Timing_Domain_Audit.zip": {
+    "sha256": "e22b2f58c684508711a565d5d68ba8cff8be858c733e6b7ebaf0ff2792a83d87",
+    "manifest_rows": 23,
+    "bad": []
+  }
+}

@@ -1,0 +1,5 @@
+rule,eligible,affected,mean_length_percent,anchor_disagree,anchor_total,lowlight_reversals
+UNGATED,90,6,4.7890,22,450,7
+IV,64,6,6.7345,22,320,5
+FF,45,2,2.4092,6,225,3
+JOINT,28,2,3.8719,6,140,1
