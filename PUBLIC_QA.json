@@ -13,8 +13,8 @@
   "mobile_no_page_overflow": true,
   "external_requests": 0,
   "browser_errors": [],
-  "html_sha256": "ee8b2c594acabe63935b192d2393dfd9a5c816af23f5d29ecc2d7f58f962e63e",
-  "scope": "Rounded archived decision display and synthetic fixed-path examples; not a scientific raw-source replay or physical validation.",
+  "html_sha256": "424d6d66ab431ecdfeecb7f6a1472f9bd2847963b10554e1e00cbae674037c24",
+  "scope": "Public display of the 72 campaign and 252 deadline/mean archived rows and synthetic fixed-path examples; not a raw-source replay or physical validation.",
   "original_ledger_identity_field_checks": 280,
   "original_exact_bound_or_rounding_checks": 102,
   "private_planner_sha256": "cb5f5ab64b6b905443495f40cbe30c198af35941c0598e45f320a21ab44d3f5a",
@@ -28,5 +28,20 @@
   },
   "source_snapshot_python_files": 10,
   "public_core_tests": 5,
-  "interval_box_cases": 1000
+  "interval_box_cases": 1000,
+  "deadline_browser_qa": {
+    "status": "PASS",
+    "matched": 252,
+    "missing": 1008,
+    "feasible": 238,
+    "infeasible": 14,
+    "csv_downloads": 1,
+    "example_value": "67.435320%",
+    "mobile_no_page_overflow": true,
+    "external_requests": 0,
+    "browser_errors": [],
+    "html_sha256": "424d6d66ab431ecdfeecb7f6a1472f9bd2847963b10554e1e00cbae674037c24"
+  },
+  "public_interface": "Standalone HTML/JavaScript; Python only for scientific verification/reproduction and deterministic static build",
+  "release": "RC3 Public Companion v2"
 }

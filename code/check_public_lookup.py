@@ -19,3 +19,12 @@ with (R/'data/decision_lookup.csv').open(newline='') as f:csv_rows=list(csv.Dict
 assert csv_rows==[{k:'' if v is None else str(v) for k,v in r.items()} for r in rows]
 html=(R/'docs/index.html').read_text();embedded=json.loads(re.search(r'<script id="ledger" type="application/json">(.*?)</script>',html,re.S)[1]);assert embedded==rows
 print('PASS: 72 rows, status and identity checks, CSV/JSON/application parity; physical STOP HOLD.')
+
+with (R/'data/deadline_lookup_rounded.csv').open(newline='') as f:
+ reader=csv.reader(f);fields=next(reader);deadlines=list(reader)
+embedded_deadline=json.loads(re.search(r'<script id="deadlineLedger" type="application/json">(.*?)</script>',html,re.S)[1]);assert embedded_deadline=={'fields':fields,'rows':deadlines}
+deadline_rows=[dict(zip(fields,r)) for r in deadlines]
+assert len(deadline_rows)==252 and {(r['cap'],r['inventory_cap'],r['objective']) for r in deadline_rows}=={(c,str(i),o) for c in ['R1','G1'] for i in range(4,13) for o in ['mean',*map(str,range(2,15))]}
+assert collections.Counter(r['status'] for r in deadline_rows)=={'EXACT_LEXICOGRAPHIC_OPTIMUM':238,'NO_CERTIFICATE':14}
+assert all(r['physical_stop']=='HOLD' for r in deadline_rows)
+print('PASS: 252 deadline rows, exact embedded CSV parity, status and coverage checks.')

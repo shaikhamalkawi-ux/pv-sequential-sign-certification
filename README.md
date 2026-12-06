@@ -6,16 +6,17 @@ Research companion to **Exact robustness and finite adaptability of sequential s
 
 **Primary interface: standalone HTML/JavaScript (`docs/index.html`).** No Python, Colab, installation, login or server is required to use the downloaded application. Python is retained only for scientific verification, reproducibility and rebuilding the static application.
 
-- Hosted site (GitHub Pages activation required): https://shaikhamalkawi-ux.github.io/pv-sequential-sign-certification/
+- **Live HTML application:** https://shaikhamalkawi-ux.github.io/pv-sequential-sign-certification/
 - [Browser application source](docs/index.html): download the HTML file and open it locally. It works offline without a server, account, installation or external data transfers.
 - Use **Load recorded example**, then compare the reference-bank choices for four distinct objectives. Try the five-reference G(1) shared-vector mean to see a bounded recommendation rather than an exact optimum. Lower the inventory to four to see infeasibility.
+- Use **Load 8-condition example** to explore the 252 deadline/mean choices with independently adverse pair-conditioned gains. For G(1), inventory five and deadline eight, the archived optimal completion coordinate measure is 67.435320%; not an every-pair guarantee.
 - The separate editable teaching example illustrates why a strict first crossing need not give the correct full-response sign. It uses synthetic numbers, not measurements.
 
 ## What this public release contains
 
 - `data/decision_lookup.csv`: all 72 requests from the archived four-objective EC10 planner, with selected reference IDs, proof status and rounded objective values (outward-rounded interval/regret bounds). These are derived decision records, not producer measurements. 51 exact-objective selections, 16 proved selections with bounded objective values, one unresolved optimum with bounded regret, four infeasible requests.
 - `data/deadline_lookup_rounded.csv`: 252 archived deadline/mean requests, 238 feasible and 14 infeasible. `data/s22_record_compatibility_summary.csv` and `data/s23_measured_curve_summary.csv`: aggregate diagnostic summaries only; S23 counts repeated anchor cases on three modules, not independent specimens.
-- `docs/index.html`: self-contained interactive display of those archived decisions plus an exact-decimal synthetic first-acceptance exercise. No external requests are needed. It does not recompute the complete empirical optimization or authenticate user inputs.
+- `docs/index.html`: self-contained interactive display of the 72 campaign and 252 deadline decisions plus an exact-decimal synthetic first-acceptance exercise. No external requests are needed. It does not recompute the complete empirical optimization or authenticate user inputs.
 - `code/certification.py`: small, independently runnable exact-rational implementations of local range compression (Proposition 1) and the prescribed fixed-path strict first-acceptance rule. `tests/test_core.py` tests these on explicitly synthetic examples.
 - `source_snapshot/`: selected original EC10 verification scripts and input-hash register, unchanged from the private companion. These are supplied for inspection; full replay additionally requires the exact lawful source files and archived certificate ledgers described there. They are not a self-contained reproduction of the historical scientific chain.
 
