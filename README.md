@@ -1,6 +1,8 @@
 # PV sequential sign certification
 
-Research companion to **Exact robustness and finite adaptability of sequential sign decisions under coupled calibration gains** (EC10-RC5 author-review candidate; original ESTI14 planner from EC10-RC3). Journal of Global Optimization is the intended journal; this is an author-review research release, not a published article or a claim of journal acceptance.
+Research companion for **Exact robust reference-bank selection for sequential sign decisions in photovoltaic testing** (RD5-EP6 Reader First; Elsevier *Operations Research Perspectives* author-review candidate). The research article is not submitted or accepted. The public application remains a scope-limited, precomputed ESTI14 decision/teaching companion; it is **not** a general bank optimizer or a physical laboratory STOP controller. Earlier EC10 research results underpin the historical lookups, but the latest paper and supplementary proofs are maintained separately.
+
+**Start here:** [Reader-first research and supplement navigation](docs/READING_GUIDE.md). The full scientific reproduction requires lawfully accessed, hash-matching third-party inputs and controlled evidence; this public snapshot is intentionally incomplete.
 
 ## Try the interactive companion
 
