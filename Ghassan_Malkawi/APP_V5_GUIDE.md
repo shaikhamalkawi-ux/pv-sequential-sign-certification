@@ -1,0 +1,17 @@
+# PV Decision Studio V5 — release and usage
+
+Scientific baseline: RD5–EP7 / R26 author-review manuscript (unchanged). Public companion V5, not a new scientific manuscript version.
+
+## Use
+Open the standalone HTML in a modern browser, or visit the GitHub Pages named route. No server, Python, installation, login or network connection is required for the embedded computations. The application is English-only. A synthetic worked example is loaded at start. Download the Excel example (Inputs and Read me sheets), replace literal input values, then upload it. CSV is an alternative. Inputs stay in the browser. Save a standalone copy from the page, or download the HTML directly.
+
+## Implemented mathematical scope
+The new custom-data analysis is an exact rational, single-held-pair, fixed-order, nominal-gain specialization (x=q=1) of the prescribed sequential rule. The accepted workbook format is 2–12 conditions including STC, 2–6 eligible reference identities, positive STC-normalized response values and two nonnegative weight vectors summing exactly to 1. It checks each subset over the closed weight interval by testing all roots of the affine full/partial contrasts and partial-contrast plus/minus reference-residual pair differences, and an interior point of each open cell. The strict crossing and tie policy are exact. It independently checks direct first acceptance against the backward Boolean predicate and compares finite common-weight scenario exclusions to exhaustive bank enumeration. It gives a minimum-size bank only in the stated nominal problem; ties among equal-size minima appear in JSON. It permits nonacceptance. The isolated tie fixture is the existing source-free R16A example; the default nonmonotonic fixture is synthetic software QA, not measured PV evidence.
+
+The full continuous robust gain-box verifier, general correlated gains, sparse-cell uncertainty model, real-panel library frontier optimization and numerical MILP are not executed by this HTML. The Research methods tab identifies these boundaries and links to selected public scientific Python sources. The old V4 planner is embedded byte-identically and also available as docs/legacy.html. It retains all frozen 72 campaign and 252 deadline lookups, summaries and original declarations. Physical STOP remains HOLD. No new scientific results or third-party data were added.
+
+## Verification
+21 new browser checks PASS, including default result, isolated event, policy switch, stale-result invalidation, exact workbook/CSV round trip, offline save/reopen, export, old planner inside iframe, mobile width, no errors or external requests. Chromium's file:// navigation is blocked by the test environment's administrator policy; the exact HTML and the saved copy were loaded as in-memory documents with offline networking. Therefore desktop double-click navigation itself was not exercised. Native Excel is not required; XLSX ZIP decompression uses modern browser APIs, and CSV is the fallback if unavailable. Four original V4 browser suites and 5 core unit tests passed; 72 and 252 lookup records and 39 simulation group summaries match the frozen embedded values. See APP_V5_QA.json and APP_V4_REPLAY_QA.json. No human or physical laboratory validation is implied.
+
+## Rebuild and test
+From the repository root: `python code/build_public_app.py`, `python code/check_public_lookup.py`, `python -m unittest discover -s tests -v`, `python tests/guided_browser_check.py /path/to/qa_output` (Playwright/Chromium for browser QA only).

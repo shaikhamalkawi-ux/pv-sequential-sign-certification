@@ -1,0 +1,62 @@
+{
+  "campaign": {
+    "status": "PASS",
+    "lookup_rows": 72,
+    "statuses": {
+      "NO_SAFE_BANK": 4,
+      "EXACT_MINIMUM": 51,
+      "BOUNDED_NOT_SEPARATED": 1,
+      "PROVED_OPTIMUM_WITH_SIZE_TIEBREAK": 16
+    },
+    "missing_declaration_cases": 288,
+    "csv_downloads": 3,
+    "teaching_checks": 4,
+    "mobile_no_page_overflow": true,
+    "external_requests": 0,
+    "browser_errors": [],
+    "html_sha256": "19c155339269ad601724f693d48ffd6f9e6a900d538fb8559ca0fd75accb31e0",
+    "scope": "Rounded archived decision display and synthetic fixed-path examples; not a scientific raw-source replay or physical validation."
+  },
+  "deadline": {
+    "status": "PASS",
+    "matched": 252,
+    "missing": 1008,
+    "feasible": 238,
+    "infeasible": 14,
+    "csv_downloads": 1,
+    "example_value": "67.435320%",
+    "mobile_no_page_overflow": true,
+    "external_requests": 0,
+    "browser_errors": [],
+    "html_sha256": "19c155339269ad601724f693d48ffd6f9e6a900d538fb8559ca0fd75accb31e0"
+  },
+  "studio": {
+    "status": "PASS",
+    "count": 72,
+    "gated": 288,
+    "points": 884,
+    "inventory": 612,
+    "report_downloads": 2,
+    "print_action": true,
+    "quick_examples": 3,
+    "evidence_rows": 8,
+    "mobile_no_page_overflow": true,
+    "external_requests": 0,
+    "browser_errors": [],
+    "html_sha256": "19c155339269ad601724f693d48ffd6f9e6a900d538fb8559ca0fd75accb31e0"
+  },
+  "simulation": {
+    "status": "PASS",
+    "filter_configurations": 14,
+    "bank_summary_rows": 42,
+    "fit_rows": 14,
+    "download_checks": 1,
+    "worked_example_checks": 1,
+    "physical_stop": "HOLD",
+    "original_report_remains_gated": true,
+    "external_requests": 0,
+    "browser_errors": 0,
+    "mobile_no_overflow": true,
+    "html_sha256": "19c155339269ad601724f693d48ffd6f9e6a900d538fb8559ca0fd75accb31e0"
+  }
+}

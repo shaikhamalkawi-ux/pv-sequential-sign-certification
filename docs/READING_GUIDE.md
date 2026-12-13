@@ -1,6 +1,6 @@
 # Reader-first guide to the PV sequential-sign research
 
-**Author-review documentation only.** This guide accompanies the one-paper RD5–EP7 / R25 author-review revision of *Exact robust reference-bank selection for sequential comparisons of photovoltaic modules* (Elsevier *Operations Research Perspectives* candidate). The work has not been submitted or accepted. The interactive app is the original-contract V4 public snapshot, not a general optimizer or laboratory controller.
+**Author-review documentation only.** This guide accompanies the one-paper RD5–EP7 / R26 author-review revision of *Exact robust reference-bank selection for sequential comparisons of photovoltaic modules* (Elsevier *Operations Research Perspectives* candidate). The work has not been submitted or accepted. The V5 app adds exact nominal single-pair analysis with Excel/CSV inputs, while retaining the original-contract V4 planner. It is not a general robust optimizer or laboratory controller. [Open Ghassan_Malkawi PV Decision Studio](https://shaikhamalkawi-ux.github.io/pv-sequential-sign-certification/Ghassan_Malkawi/).
 
 [Current contribution-to-code map and exact teaching examples](../Ghassan_Malkawi/CONTRIBUTIONS.md).
 

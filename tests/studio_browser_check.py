@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 R=Path(__file__).resolve().parents[1];out=Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=True)
 rows=json.loads((R/'data/decision_lookup.json').read_text());dl=list(csv.DictReader((R/'data/deadline_lookup_rounded.csv').open(newline='')))
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);page=b.new_page(viewport={'width':1440,'height':1050},accept_downloads=True);errors=[];requests=[];page.on('pageerror',lambda e:errors.append(str(e)));page.route('**/*',lambda r:(requests.append(r.request.url),r.abort()));page.set_content((R/'docs/index.html').read_text(),wait_until='load')
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);page=b.new_page(viewport={'width':1440,'height':1050},accept_downloads=True);errors=[];requests=[];page.on('pageerror',lambda e:errors.append(str(e)));page.route('**/*',lambda r:(requests.append(r.request.url),r.abort()));page.set_content((R/'docs/legacy.html').read_text(),wait_until='load')
  assert page.locator('#reportBody').is_hidden() and page.locator('#reportExport').is_disabled()
  assert page.locator('#s22Body tr').count()==4 and page.locator('#s23Body tr').count()==4
  page.screenshot(path=str(out/'01_start.png'))
@@ -22,4 +22,4 @@ with sync_playwright() as p:
  page.locator('#exactExample').click();assert page.locator('#reportCampaign').inner_text()=='Exact objective and selection';assert '154.188' in page.locator('#reportCells').inner_text()
  page.locator('#infeasibleExample').click();assert page.locator('#reportBody').is_hidden() and page.locator('#reportExport').is_disabled()
  page.locator('#startExample').click();page.set_viewport_size({'width':390,'height':844});assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');page.locator('header').scroll_into_view_if_needed();page.screenshot(path=str(out/'04_mobile.png'));page.locator('#deadlinePlot').scroll_into_view_if_needed();page.screenshot(path=str(out/'05_mobile_chart.png'));page.locator('#review').scroll_into_view_if_needed();page.screenshot(path=str(out/'06_mobile_report.png'));assert not errors and not requests,(errors,requests);b.close()
-qa={'status':'PASS',**result,'report_downloads':2,'print_action':True,'quick_examples':3,'evidence_rows':8,'mobile_no_page_overflow':True,'external_requests':len(requests),'browser_errors':errors,'html_sha256':hashlib.sha256((R/'docs/index.html').read_bytes()).hexdigest()};(out/'studio_qa.json').write_text(json.dumps(qa,indent=2)+'\n');print(qa)
+qa={'status':'PASS',**result,'report_downloads':2,'print_action':True,'quick_examples':3,'evidence_rows':8,'mobile_no_page_overflow':True,'external_requests':len(requests),'browser_errors':errors,'html_sha256':hashlib.sha256((R/'docs/legacy.html').read_bytes()).hexdigest()};(out/'studio_qa.json').write_text(json.dumps(qa,indent=2)+'\n');print(qa)

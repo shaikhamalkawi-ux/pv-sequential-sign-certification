@@ -17,7 +17,7 @@ assert lookup['G1',5,'shared_mean']['proof_status']=='BOUNDED_NOT_SEPARATED'
 assert Decimal(lookup['G1',5,'shared_mean']['regret_upper_display'])==Decimal('0.002436832')
 with (R/'data/decision_lookup.csv').open(newline='') as f:csv_rows=list(csv.DictReader(f))
 assert csv_rows==[{k:'' if v is None else str(v) for k,v in r.items()} for r in rows]
-html=(R/'docs/index.html').read_text();embedded=json.loads(re.search(r'<script id="ledger" type="application/json">(.*?)</script>',html,re.S)[1]);assert embedded==rows
+html=(R/'docs/legacy.html').read_text();embedded=json.loads(re.search(r'<script id="ledger" type="application/json">(.*?)</script>',html,re.S)[1]);assert embedded==rows
 print('PASS: 72 rows, status and identity checks, CSV/JSON/application parity; physical STOP HOLD.')
 
 with (R/'data/deadline_lookup_rounded.csv').open(newline='') as f:

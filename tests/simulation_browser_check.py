@@ -6,7 +6,7 @@ R=Path(__file__).resolve().parents[1];out=Path(sys.argv[1]);out.mkdir(parents=Tr
 d=json.loads((R/'data/simulation_summary.json').read_text())
 assert len(d['groups'])==39 and len(d['aggregate'])==3 and len(d['fit_free'])==14
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);page=b.new_page(viewport={'width':1440,'height':1050},accept_downloads=True);errors=[];requests=[];page.on('pageerror',lambda e:errors.append(str(e)));page.route('**/*',lambda r:(requests.append(r.request.url),r.abort()));page.set_content((R/'docs/index.html').read_text(),wait_until='load')
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);page=b.new_page(viewport={'width':1440,'height':1050},accept_downloads=True);errors=[];requests=[];page.on('pageerror',lambda e:errors.append(str(e)));page.route('**/*',lambda r:(requests.append(r.request.url),r.abort()));page.set_content((R/'docs/legacy.html').read_text(),wait_until='load')
  keys=['all',*dict.fromkeys(r['scenario']+'|'+r['mode'] for r in d['groups'])];assert len(keys)==14
  for k in keys:
   page.locator('#simGroup').select_option(k); rows=d['aggregate'] if k=='all' else [r for r in d['groups'] if r['scenario']+'|'+r['mode']==k];a=rows[0];assert a['inventory']==4
@@ -24,4 +24,4 @@ with sync_playwright() as p:
  page.locator('#simulation').scroll_into_view_if_needed();page.screenshot(path=str(out/'simulation_desktop.png'))
  page.set_viewport_size({'width':390,'height':844});assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');page.locator('#simulation').scroll_into_view_if_needed();page.screenshot(path=str(out/'simulation_mobile.png'))
  assert not errors and not requests,(errors,requests);b.close()
-q=dict(status='PASS',filter_configurations=len(keys),bank_summary_rows=42,fit_rows=14,download_checks=1,worked_example_checks=1,physical_stop='HOLD',original_report_remains_gated=True,external_requests=0,browser_errors=0,mobile_no_overflow=True,html_sha256=hashlib.sha256((R/'docs/index.html').read_bytes()).hexdigest());(out/'simulation_ui_QA.json').write_text(json.dumps(q,indent=2)+'\n');print(q)
+q=dict(status='PASS',filter_configurations=len(keys),bank_summary_rows=42,fit_rows=14,download_checks=1,worked_example_checks=1,physical_stop='HOLD',original_report_remains_gated=True,external_requests=0,browser_errors=0,mobile_no_overflow=True,html_sha256=hashlib.sha256((R/'docs/legacy.html').read_bytes()).hexdigest());(out/'simulation_ui_QA.json').write_text(json.dumps(q,indent=2)+'\n');print(q)

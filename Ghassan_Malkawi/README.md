@@ -1,8 +1,12 @@
 # Ghassan Malkawi — PV sequential sign certification
 
-**Ghassan_Malkawi** research companion for *Exact robust reference-bank selection for sequential comparisons of photovoltaic modules* (RD5–EP7; R25 author-review manuscript). Not submitted or accepted.
+**Ghassan_Malkawi** research companion for *Exact robust reference-bank selection for sequential comparisons of photovoltaic modules* (RD5–EP7; R26 author-review manuscript). Not submitted or accepted.
 
 [Mathematical contributions](CONTRIBUTIONS.md) · [Existing browser application](https://shaikhamalkawi-ux.github.io/pv-sequential-sign-certification/) · [Source access](../SOURCE_ACCESS.md)
+
+## V5 application
+
+[**Open Ghassan_Malkawi Decision Studio**](https://shaikhamalkawi-ux.github.io/pv-sequential-sign-certification/Ghassan_Malkawi/). [Download HTML source](../docs/index.html) and [example workbook](../docs/Ghassan_Malkawi_PV_Example.xlsx). Open the HTML directly, load the prefilled synthetic example or upload your own template-compatible data. Save the analysis as JSON or CSV. See [app verification](APP_V5_QA.json).
 
 ## Public additions
 
@@ -26,4 +30,4 @@ Optional: `z3-solver` for the RD1 solver (the independent oracle can run without
 
 ## Scope and source rights
 
-The public HTML is unchanged: a standalone recorded decision/teaching companion, not a general optimizer or a physical STOP controller. The new selected code enables algorithm inspection and synthetic verification. It does not provide full EP7 reproduction or authorize distribution of controlled ESM2–7, third-party matrices, weather records, exact witness/certificate ledgers, source-derived transcriptions, unpublished manuscript PDFs or personal author records. Exact source-dependent replay requires lawfully supplied matching files. Repository-wide licensing remains an author decision; public availability alone is not a grant of a new licence. No DOI, author approval, independent human referee signoff, or actual prospective laboratory stopping claim is implied.
+The V5 public HTML adds a bounded exact nominal single-pair analysis for user-supplied XLSX/CSV inputs and preserves the V4 recorded-panel planner unchanged inside the offline app. It is not the general gain-box optimizer or a physical STOP controller. The new selected code enables algorithm inspection and synthetic verification. It does not provide full EP7 reproduction or authorize distribution of controlled ESM2–7, third-party matrices, weather records, exact witness/certificate ledgers, source-derived transcriptions, unpublished manuscript PDFs or personal author records. Exact source-dependent replay requires lawfully supplied matching files. Repository-wide licensing remains an author decision; public availability alone is not a grant of a new licence. No DOI, author approval, independent human referee signoff, or actual prospective laboratory stopping claim is implied.

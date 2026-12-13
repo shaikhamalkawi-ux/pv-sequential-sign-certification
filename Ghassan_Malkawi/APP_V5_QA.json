@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checks": [
+    "default exact minimum",
+    "nonmonotonicity fixture",
+    "first vs all-prefix distinct",
+    "saved HTML opens as standalone content",
+    "isolated tie detected exactly",
+    "edit invalidates results",
+    "strict-opposite policy exact",
+    "single-point query",
+    "embedded Excel download exact bytes",
+    "XLSX import exact round trip",
+    "CSV import exact round trip",
+    "JSON export exact",
+    "bank CSV export",
+    "invalid file fail closed",
+    "invalid window fail closed",
+    "embedded original archive works offline",
+    "original bounded status retained",
+    "original infeasibility gate",
+    "research contribution tab",
+    "mobile no page overflow",
+    "no runtime errors or external network requests"
+  ],
+  "count": 21,
+  "browser": "Chromium offline, in-memory HTML (file: navigation blocked by environment)",
+  "external_requests": [],
+  "runtime_errors": [],
+  "html_sha256": "acc86491dac1617a7b2fed7279d7a9af595d31ba151914a65ad6604f0ae50a44",
+  "example_sha256": "2d94bb91427bf4012077abc65002dee1bede307aaee22f72817f8a16864baa8c"
+}

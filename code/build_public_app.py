@@ -13,4 +13,7 @@ for key,name in [('s22','s22_record_compatibility_summary.csv'),('s23','s23_meas
     with (ROOT/'data'/name).open(newline='') as f:evidence[key]=list(csv.DictReader(f))
 assert template.count('__EVIDENCE__')==template.count('__SIMULATION__')==1
 sim=json.loads((ROOT/'data/simulation_summary.json').read_text())
-(ROOT/'docs/index.html').write_text(template.replace('__LEDGER__',compact(rows)).replace('__DEADLINES__',compact({'fields':fields,'rows':deadlines})).replace('__EVIDENCE__',compact(evidence)).replace('__SIMULATION__',compact(sim)),encoding='utf-8')
+(ROOT/'docs/legacy.html').write_text(template.replace('__LEDGER__',compact(rows)).replace('__DEADLINES__',compact({'fields':fields,'rows':deadlines})).replace('__EVIDENCE__',compact(evidence)).replace('__SIMULATION__',compact(sim)),encoding='utf-8')
+
+from build_guided_app import build_guided
+build_guided()

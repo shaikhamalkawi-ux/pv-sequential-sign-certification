@@ -1,6 +1,6 @@
 # Ghassan Malkawi — PV sequential sign certification
 
-Research companion for **Exact robust reference-bank selection for sequential comparisons of photovoltaic modules** (RD5-EP7 / R25 author-review revision; Elsevier *Operations Research Perspectives* author-review candidate). The research article is not submitted or accepted. The public application remains a scope-limited, precomputed ESTI14 decision/teaching companion; it is **not** a general bank optimizer or a physical laboratory STOP controller. Earlier EC10 research results underpin the historical lookups, but the latest paper and supplementary proofs are maintained separately.
+Research companion for **Exact robust reference-bank selection for sequential comparisons of photovoltaic modules** (RD5-EP7 / R26 author-review revision; Elsevier *Operations Research Perspectives* author-review candidate). The research article is not submitted or accepted. The V5 application adds exact nominal, single-pair analysis for template-compatible user data and preserves the frozen ESTI14 planner. It is not the general robust gain-box optimizer or a physical laboratory STOP controller. Earlier EC10 research results underpin the historical lookups, but the latest paper and supplementary proofs are maintained separately.
 
 **Start here:** [Reader-first research and supplement navigation](docs/READING_GUIDE.md). The full scientific reproduction requires lawfully accessed, hash-matching third-party inputs and controlled evidence; this public snapshot is intentionally incomplete.
 
@@ -8,13 +8,18 @@ Research companion for **Exact robust reference-bank selection for sequential co
 
 [**Ghassan_Malkawi — selected algorithms, verification examples and contribution map**](Ghassan_Malkawi/README.md). Includes the original RD1–RD5 selected code, shared Boolean scenario cuts, compact and grouped MILP formulations, source-free exact proof-boundary and window checks, and two R25 illustrative figure sources. See the [verification record](Ghassan_Malkawi/VERIFICATION.md). These are selected public resources, not complete EP7 reproduction or an authorized full ESM2–7 release.
 
-[Ghassan_Malkawi project landing page source](docs/Ghassan_Malkawi/index.html) (the original app URL is retained).
+[**Ghassan_Malkawi — PV Decision Studio V5**](https://shaikhamalkawi-ux.github.io/pv-sequential-sign-certification/Ghassan_Malkawi/) · [Standalone HTML source](docs/Ghassan_Malkawi/index.html) · [Excel example](docs/Ghassan_Malkawi_PV_Example.xlsx) · [CSV example](docs/Ghassan_Malkawi_PV_Example.csv) · [V5 guide](Ghassan_Malkawi/APP_V5_GUIDE.md).
+
+## V5 — analyze your own data
+
+The English-only interface opens with a synthetic worked example. Download the Excel or CSV example, replace literal input values and upload locally. Exact rational event checks cover the declared closed weight window at nominal gains for one held pair and a fixed order. The original V4 planner is embedded unchanged and available at [legacy.html](docs/legacy.html). The general robust verifier and MILP implementations remain separate Python research resources. See the [V5 QA](Ghassan_Malkawi/APP_V5_QA.json) and [V4 regression QA](Ghassan_Malkawi/APP_V4_REPLAY_QA.json).
 
 ## Try the interactive companion
 
 **Primary interface: standalone HTML/JavaScript (`docs/index.html`).** No Python, Colab, installation, login or server is required to use the downloaded application. Python is retained only for scientific verification, reproducibility and rebuilding the static application.
 
-- **Live HTML application:** https://shaikhamalkawi-ux.github.io/pv-sequential-sign-certification/
+- **Live HTML application:** https://shaikhamalkawi-ux.github.io/pv-sequential-sign-certification/Ghassan_Malkawi/
+- Select **Recorded-panel planner** for the following archived controls.
 - [Browser application source](docs/index.html): download the HTML file and open it locally. It works offline without a server, account, installation or external data transfers.
 - Use **Load recorded example**, then compare the reference-bank choices for four distinct objectives. Try the five-reference G(1) shared-vector mean to see a bounded recommendation rather than an exact optimum. Lower the inventory to four to see infeasibility.
 - Use **Load 8-condition example** to explore the 252 deadline/mean choices with independently adverse pair-conditioned gains. For G(1), inventory five and deadline eight, the archived optimal completion coordinate measure is 67.435320%; not an every-pair guarantee.
@@ -34,7 +39,7 @@ Use **Start with a worked example**, then inspect **Decision report** and **Dead
 
 - `data/decision_lookup.csv`: all 72 requests from the archived four-objective EC10 planner, with selected reference IDs, proof status and rounded objective values (outward-rounded interval/regret bounds). These are derived decision records, not producer measurements. 51 exact-objective selections, 16 proved selections with bounded objective values, one unresolved optimum with bounded regret, four infeasible requests.
 - `data/deadline_lookup_rounded.csv`: 252 archived deadline/mean requests, 238 feasible and 14 infeasible. `data/s22_record_compatibility_summary.csv` and `data/s23_measured_curve_summary.csv`: aggregate diagnostic summaries only; S23 counts repeated anchor cases on three modules, not independent specimens.
-- `docs/index.html`: self-contained interactive display of the 72 campaign and 252 deadline decisions plus an exact-decimal synthetic first-acceptance exercise. No external requests are needed. It does not recompute the complete empirical optimization or authenticate user inputs.
+- `docs/legacy.html`: self-contained interactive display of the 72 campaign and 252 deadline decisions plus an exact-decimal synthetic first-acceptance exercise. No external requests are needed. It does not recompute the complete empirical optimization or authenticate user inputs.
 - `code/certification.py`: small, independently runnable exact-rational implementations of local range compression (Proposition 1) and the prescribed fixed-path strict first-acceptance rule. `tests/test_core.py` tests these on explicitly synthetic examples.
 - `source_snapshot/`: selected original EC10 verification scripts and input-hash register, unchanged from the private companion. These are supplied for inspection; full replay additionally requires the exact lawful source files and archived certificate ledgers described there. They are not a self-contained reproduction of the historical scientific chain.
 
