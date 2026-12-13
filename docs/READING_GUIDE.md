@@ -1,6 +1,8 @@
 # Reader-first guide to the PV sequential-sign research
 
-**Author-review documentation only.** This guide accompanies the one-paper RD5-EP6 reader-first revision of *Exact robust reference-bank selection for sequential sign decisions in photovoltaic testing* (Elsevier *Operations Research Perspectives* candidate). The work has not been submitted or accepted. The interactive app is the original-contract V4 public snapshot, not a general optimizer or laboratory controller.
+**Author-review documentation only.** This guide accompanies the one-paper RD5–EP7 / R25 author-review revision of *Exact robust reference-bank selection for sequential comparisons of photovoltaic modules* (Elsevier *Operations Research Perspectives* candidate). The work has not been submitted or accepted. The interactive app is the original-contract V4 public snapshot, not a general optimizer or laboratory controller.
+
+[Current contribution-to-code map and exact teaching examples](../Ghassan_Malkawi/CONTRIBUTIONS.md).
 
 ## Read the paper in this order
 

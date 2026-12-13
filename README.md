@@ -1,8 +1,14 @@
-# PV sequential sign certification
+# Ghassan Malkawi — PV sequential sign certification
 
-Research companion for **Exact robust reference-bank selection for sequential sign decisions in photovoltaic testing** (RD5-EP6 Reader First; Elsevier *Operations Research Perspectives* author-review candidate). The research article is not submitted or accepted. The public application remains a scope-limited, precomputed ESTI14 decision/teaching companion; it is **not** a general bank optimizer or a physical laboratory STOP controller. Earlier EC10 research results underpin the historical lookups, but the latest paper and supplementary proofs are maintained separately.
+Research companion for **Exact robust reference-bank selection for sequential comparisons of photovoltaic modules** (RD5-EP7 / R25 author-review revision; Elsevier *Operations Research Perspectives* author-review candidate). The research article is not submitted or accepted. The public application remains a scope-limited, precomputed ESTI14 decision/teaching companion; it is **not** a general bank optimizer or a physical laboratory STOP controller. Earlier EC10 research results underpin the historical lookups, but the latest paper and supplementary proofs are maintained separately.
 
 **Start here:** [Reader-first research and supplement navigation](docs/READING_GUIDE.md). The full scientific reproduction requires lawfully accessed, hash-matching third-party inputs and controlled evidence; this public snapshot is intentionally incomplete.
+
+## Latest mathematical code and evidence
+
+[**Ghassan_Malkawi — selected algorithms, verification examples and contribution map**](Ghassan_Malkawi/README.md). Includes the original RD1–RD5 selected code, shared Boolean scenario cuts, compact and grouped MILP formulations, source-free exact proof-boundary and window checks, and two R25 illustrative figure sources. See the [verification record](Ghassan_Malkawi/VERIFICATION.md). These are selected public resources, not complete EP7 reproduction or an authorized full ESM2–7 release.
+
+[Ghassan_Malkawi project landing page source](docs/Ghassan_Malkawi/index.html) (the original app URL is retained).
 
 ## Try the interactive companion
 
