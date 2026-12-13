@@ -27,6 +27,6 @@
   "browser": "Chromium offline, in-memory HTML (file: navigation blocked by environment)",
   "external_requests": [],
   "runtime_errors": [],
-  "html_sha256": "acc86491dac1617a7b2fed7279d7a9af595d31ba151914a65ad6604f0ae50a44",
+  "html_sha256": "842bb968b1c369918b65d26126470cf7e2c75eae49d131456660602e97ff55f5",
   "example_sha256": "2d94bb91427bf4012077abc65002dee1bede307aaee22f72817f8a16864baa8c"
 }
